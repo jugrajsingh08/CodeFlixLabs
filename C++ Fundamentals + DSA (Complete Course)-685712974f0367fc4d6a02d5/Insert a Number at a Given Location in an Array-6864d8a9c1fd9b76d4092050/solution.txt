@@ -1,0 +1,1 @@
+[{"code":"#include<iostream>\r\nusing namespace std;\r\nint main(){\r\n    int n;\r\n    cin >> n;\r\n    int arr[n];\r\n    for(int i=0 ;i<n ; i++){\r\n        cin >> arr[i];\r\n    }\r\n    for(int i=0 ; i<n ; i++){\r\n        cout << i << arr[i];\r\n    }\r\n}","language":"cpp","time":"2025-07-20T09:42:26.662Z","isCorrect":false}]
