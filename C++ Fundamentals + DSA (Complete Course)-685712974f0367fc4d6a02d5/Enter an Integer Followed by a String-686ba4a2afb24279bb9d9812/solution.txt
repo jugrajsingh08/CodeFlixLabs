@@ -1,0 +1,1 @@
+[{"code":"// Write your code here...\r\n#include<iostream>\r\nusing namespace std;\r\nint main(){\r\n    int i;\r\n    string s;\r\n    cin >> i >> s;\r\n    cout << i <<\" \" << s;\r\n}","language":"cpp","time":"2025-07-31T08:52:08.280Z","isCorrect":true}]
