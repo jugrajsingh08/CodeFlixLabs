@@ -1,0 +1,1 @@
+[{"code":"// Write your code here...\r\n#include<iostream>\r\nusing namespace std;\r\nint main(){\r\n    double length;\r\n    double width;\r\n    cin >> length >> width;\r\n    double perimeter = 2 * (length + width);\r\n    double area = length * width;\r\n    cout << perimeter << area;\r\n\r\n}","language":"cpp","time":"2025-07-31T08:47:44.878Z","isCorrect":false}]
