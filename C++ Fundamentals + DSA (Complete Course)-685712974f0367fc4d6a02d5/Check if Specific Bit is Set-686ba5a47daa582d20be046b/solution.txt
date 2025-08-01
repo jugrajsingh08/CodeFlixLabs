@@ -1,0 +1,1 @@
+[{"code":"#include<iostream>\r\nusing namespace std;\r\n\r\nint main(){\r\n    int n, pos;\r\n    cin >> n >> pos;\r\n    if (n & (1 << pos)){\r\n        cout << \"Set\";\r\n    } else {\r\n        cout << \"Not Set\";\r\n    }\r\n}\r\n","language":"cpp","time":"2025-08-01T10:31:09.280Z","isCorrect":true}]
