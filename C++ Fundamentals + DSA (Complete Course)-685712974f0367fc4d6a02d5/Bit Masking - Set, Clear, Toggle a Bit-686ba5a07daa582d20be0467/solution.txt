@@ -1,0 +1,1 @@
+[{"code":"// Write your code here..\r\n#include<iostream>\r\nusing namespace std;\r\nint main(){\r\n    int a,b;\r\n    cin >> a >> b;\r\n    int set = a | (1 << b);\r\n    int clear = a & ~(1 << b);\r\n    int toggle = a ^ (1 << b);\r\n}// Write your code here...","language":"cpp","time":"2025-08-01T10:06:57.984Z","isCorrect":false}]
