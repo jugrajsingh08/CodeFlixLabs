@@ -1,0 +1,36 @@
+# Compiled Object files
+*.o
+*.obj
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Executables
+*.exe
+*.out
+
+# Compiled Static libraries
+*.a
+*.lib
+
+# Build directories
+build/
+cmake-build-*/
+cmake-build-*
+
+# IDE / Editor files
+.vscode/
+.idea/
+.vs/
+*.swp
+*.swo
+*~
+
+# Java bytecode (for completeness)
+*.class
+
+# OS generated files
+.DS_Store
+Thumbs.db
